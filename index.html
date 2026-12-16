@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <title>Sufyaan — Data science, ML, built from first principles</title>
-<meta name="claude:search" content="Personal website and portfolio of Sufyaan (Mohammed Sufyaan Ayas Basha), a second-year Data Science student at the University of Melbourne and ML engineer. Dark gallery-style design with a seeded generative flow-field artwork in the hero that can be re-generated, plus an interactive gradient descent demo. Lists ML projects and fun facts about music and film.">
+<meta name="claude:search" content="Personal website and portfolio of Sufyaan (Mohammed Sufyaan Ayas Basha), a second-year Data Science student at the University of Melbourne and ML engineer. Retro print-inspired design: airmail envelope borders, a postmark stamp, a scrolling ticker, a starburst sticker, hot pink, vermilion and marigold inks, hard-shadow cards, and a seeded generative flow-field artwork in the hero. Includes an interactive gradient descent demo, ML projects, and fun facts about music and film.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Sufyaan is a Data Science student at the University of Melbourne working on ML at a startup.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:opsz,wght@9..40,400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0D0B1A;--ink:#F2EBDD;--muted:#A8A3BD;--line:rgba(242,235,221,.18);--blue:#2EC4B6;--red:#FF6B3D;--yellow:#FFC857;--onblue:#0D0B1A;--glass:rgba(13,11,26,.66);
-  --display:"Instrument Serif",Georgia,"Times New Roman",serif;--body:"DM Sans","Helvetica Neue",Arial,sans-serif;color-scheme:dark}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#F7F3EC;--ink:#17132B;--muted:#5D5972;--line:rgba(23,19,43,.2);--blue:#0B8A80;--red:#E5471A;--yellow:#C98F0A;--onblue:#F7F3EC;--glass:rgba(247,243,236,.72);color-scheme:light}}
-:root[data-theme="light"]{--bg:#F7F3EC;--ink:#17132B;--muted:#5D5972;--line:rgba(23,19,43,.2);--blue:#0B8A80;--red:#E5471A;--yellow:#C98F0A;--onblue:#F7F3EC;--glass:rgba(247,243,236,.72);color-scheme:light}
+:root{--bg:#F3E9D6;--ink:#1A1411;--muted:#5A4D45;--line:rgba(26,20,17,.25);--red:#F04E23;--pink:#FF2E93;--yellow:#FFB400;--blue:#00A19B;--navy:#1B2A8A;--onblue:#1A1411;--glass:rgba(243,233,214,.8);
+  --display:"Alfa Slab One",Georgia,"Times New Roman",serif;--body:"DM Sans","Helvetica Neue",Arial,sans-serif;--mono:"Space Mono",ui-monospace,Menlo,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150F24;--ink:#F6EAD2;--muted:#B5A9B8;--line:rgba(246,234,210,.25);--red:#FF6B3D;--pink:#FF4FA6;--yellow:#FFC531;--blue:#19C9C1;--navy:#6A79FF;--onblue:#150F24;--glass:rgba(21,15,36,.8);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#150F24;--ink:#F6EAD2;--muted:#B5A9B8;--line:rgba(246,234,210,.25);--red:#FF6B3D;--pink:#FF4FA6;--yellow:#FFC531;--blue:#19C9C1;--navy:#6A79FF;--onblue:#150F24;--glass:rgba(21,15,36,.8);color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px);overflow-x:hidden}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -103,6 +103,84 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
 .btns .listen{margin:0}
 .ghost{display:inline-block;padding:.4rem .9rem;border:1px solid var(--ink);border-radius:999px;font:700 .85rem var(--body);text-decoration:none;color:var(--ink)}
 .ghost:hover{background:var(--ink);color:var(--bg)}
+
+/* retro print theme */
+body{font-family:var(--body)}
+.bar{border-bottom:0;border-style:solid;border-width:0 0 10px;border-image:repeating-linear-gradient(135deg,var(--red) 0 14px,var(--bg) 14px 26px,var(--navy) 26px 40px,var(--bg) 40px 52px) 10}
+.bar span{font:400 1.05rem var(--display);font-style:normal}
+.bar nav a{font:700 .78rem var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
+.bar nav a:hover{color:var(--red);text-decoration:underline}
+.stamp{position:absolute;z-index:3;left:1.5rem;top:1.25rem;width:7.5rem;transform:rotate(-14deg);color:var(--ink);opacity:.88;pointer-events:none}
+.seed{border:2px solid var(--ink);border-radius:0;font-family:var(--mono);font-size:.72rem;background:var(--bg);backdrop-filter:none}
+.seed button,.ctl button{border-radius:0;border:2px solid var(--ink);font-family:var(--mono)}
+.kicker{font:700 .75rem var(--mono);background:var(--ink);color:var(--bg);display:inline-block;padding:.3rem .65rem;text-shadow:none;transform:rotate(-1.5deg);letter-spacing:.1em}
+h1{font-size:clamp(3.4rem,13.5vw,7.6rem);line-height:.95;letter-spacing:-.01em;color:var(--ink);text-shadow:4px 4px 0 var(--pink),8px 8px 0 var(--yellow)}
+.lede{font:600 1.15rem/1.45 var(--body);font-style:normal;background:var(--yellow);color:#1A1411;padding:.55rem .85rem;transform:rotate(-1deg);max-width:30ch;display:inline-block;box-shadow:5px 5px 0 var(--ink);box-decoration-break:slice}
+.meta{font:700 .75rem var(--mono);text-transform:uppercase;letter-spacing:.05em;text-shadow:none;background:var(--bg);display:inline-block;padding:.25rem .55rem;border:2px solid var(--ink)}
+.demo{background:var(--bg);border:3px solid var(--ink);border-radius:0;box-shadow:8px 8px 0 var(--pink);backdrop-filter:none}
+.ctl{font-family:var(--mono);font-size:.78rem}
+.s{border-top:3px solid var(--ink)}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.05}
+h2::before{content:"No. " counter(sec,decimal-leading-zero);display:inline-block;font:700 .72rem var(--mono);letter-spacing:.08em;color:var(--bg);background:var(--ink);padding:.25rem .55rem;transform:rotate(-2deg);margin-bottom:1rem}
+.item,.item:last-child{border:3px solid var(--ink);padding:1.25rem 1.25rem 1rem;margin:0 0 1.5rem;background:var(--bg);box-shadow:6px 6px 0 var(--ink)}
+.item h3{font-size:1.4rem;line-height:1.2}
+.tag{border:2px dashed var(--ink);color:var(--ink);border-radius:0;font-family:var(--mono);text-transform:uppercase}
+.tag.done{background:var(--blue);border:2px solid var(--ink);color:#1A1411}
+.now{background:var(--pink);color:#1A1411}
+.now a{color:#1A1411;text-decoration-color:#1A1411}
+.now h2::before{background:#1A1411;color:var(--pink)}
+.now .col p.lead{font:400 1.5rem/1.35 var(--display)}
+.facts{border-top:2px dashed #1A1411}.facts div{border-bottom:2px dashed #1A1411}
+.facts dt{color:#2A0A1B;font-family:var(--mono);font-size:.75rem}
+.band{background:var(--yellow);color:#1A1411}
+.band h2::before{background:#1A1411;color:var(--yellow)}
+.band .col p{font:700 1.45rem/1.35 var(--body)}
+.gal img{border:3px solid var(--ink);border-radius:0;box-shadow:6px 6px 0 var(--ink)}
+.listen,.ghost{border-radius:0;border:2px solid var(--ink);font-family:var(--mono);box-shadow:3px 3px 0 var(--ink)}
+.listen{color:#14102A}
+.ghost{background:var(--bg)}
+.col p.hello{font:400 clamp(2.6rem,8vw,5.2rem)/1 var(--display);font-style:normal;color:transparent;-webkit-text-stroke:2px var(--ink);background:linear-gradient(90deg,var(--pink),var(--red),var(--yellow));-webkit-background-clip:text;background-clip:text}
+.mail{font:400 clamp(1.05rem,3.4vw,2rem)/1.3 var(--display)}
+footer{border-style:solid;border-width:10px 0 0;border-image:repeating-linear-gradient(135deg,var(--red) 0 14px,var(--bg) 14px 26px,var(--navy) 26px 40px,var(--bg) 40px 52px) 10;font-family:var(--mono);font-size:.8rem;text-transform:uppercase;color:var(--ink);padding-top:1.5rem}
+@media (max-width:820px){.stamp{left:auto;right:1rem;top:3.6rem;width:5.5rem}}
+
+
+/* extra flair */
+.marquee{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;padding:.75rem 0;border-block:3px solid var(--ink);transform:rotate(-1deg) scale(1.03);margin:1.5rem 0;position:relative;z-index:2}
+.marquee .track{display:inline-block;font:700 1.05rem var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.marquee span{margin:0 1.1rem}
+.marquee i{font-style:normal;color:var(--pink)}
+.marquee i:nth-of-type(3n+2){color:var(--yellow)}.marquee i:nth-of-type(3n){color:var(--blue)}
+.burst{position:absolute;z-index:3;left:53%;top:5.5rem;width:8rem;height:8rem;background:var(--yellow);color:#1A1411;display:grid;place-items:center;text-align:center;font:700 .85rem/1.25 var(--mono);text-transform:uppercase;text-decoration:none;transform:rotate(12deg)}
+.burst:hover{background:var(--pink);color:#1A1411}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .mail.rv{transition:opacity .7s,transform .7s,background-size .45s}
+@media (prefers-reduced-motion:no-preference){
+  .marquee .track{animation:tick 40s linear infinite}
+  .burst{animation:spin 18s linear infinite}
+  .burst:hover{animation-play-state:paused}
+}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.marquee .track{white-space:normal}}
+@keyframes tick{to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(372deg)}}
+@media (max-width:820px){.burst{display:none}}
+
+/* Let's talk + lifafa details */
+.col p.hello{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--pink);-webkit-text-stroke:2.5px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--yellow),10px 10px 0 var(--ink);rotate:-2deg;transform-origin:left center;margin-bottom:1.5rem}
+.env{position:relative;display:block;width:16rem;height:10.5rem;margin-top:4.5rem;padding:0;cursor:pointer;background:var(--bg);border-style:solid;border-width:8px;border-image:repeating-linear-gradient(135deg,var(--red) 0 12px,var(--bg) 12px 22px,var(--navy) 22px 34px,var(--bg) 34px 44px) 8;perspective:700px;box-shadow:6px 6px 0 var(--ink);font:inherit;color:var(--ink)}
+.env .paper{position:absolute;left:7%;right:7%;bottom:6%;height:78%;background:var(--bg);border:2px solid var(--ink);padding:.5rem .6rem;text-align:left;font:400 .72rem/1.35 var(--mono);z-index:2;transition:transform .6s .12s cubic-bezier(.2,.8,.2,1)}
+.env .paper b{display:block;font:400 1.5rem/1.1 var(--display)}
+.env .paper em{display:block;font-style:normal;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.3rem}
+.env .pocket{position:absolute;inset:0;z-index:3;background:var(--pink);clip-path:polygon(0 100%,100% 100%,100% 30%,50% 72%,0 30%)}
+.env .flap{position:absolute;left:0;right:0;top:0;height:62%;z-index:4;background:var(--yellow);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .5s}
+.env.open .flap{transform:rotateX(180deg);z-index:1}
+.env.open .paper{transform:translateY(-82%)}
+.env:hover{box-shadow:6px 6px 0 var(--pink)}
+.env-cap{display:block;margin-top:.7rem;font:700 .72rem var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.fall{position:fixed;top:-2.5rem;z-index:60;font-size:1.7rem;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(420deg)}}
+.lf{cursor:help}
 </style>
 </head>
 <body>
@@ -113,7 +191,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
 
 <header class="hero">
   <canvas id="art" aria-hidden="true"></canvas>
+  <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="60" cy="60" r="55" stroke-width="3"/><circle cx="60" cy="60" r="33" stroke-width="1.5"/><path id="pm" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0" stroke="none"/></g><text font-family="Space Mono,monospace" font-size="10" font-weight="700" fill="currentColor"><textPath href="#pm" textLength="272" lengthAdjust="spacing">MELBOURNE · VICTORIA · AUSTRALIA · </textPath></text><text x="60" y="68" text-anchor="middle" font-family="Alfa Slab One,Georgia,serif" font-size="22" fill="currentColor">ML</text></svg>
   <div class="seed"><span>Generated art · seed <b id="seedn"></b></span><button id="reseed" type="button">New seed</button></div>
+  <a class="burst" title="Par avion" href="#contact" style="clip-path:polygon(50.0% 0.0%,60.1% 12.3%,75.0% 6.7%,77.6% 22.4%,93.3% 25.0%,87.7% 39.9%,100.0% 50.0%,87.7% 60.1%,93.3% 75.0%,77.6% 77.6%,75.0% 93.3%,60.1% 87.7%,50.0% 100.0%,39.9% 87.7%,25.0% 93.3%,22.4% 77.6%,6.7% 75.0%,12.3% 60.1%,0.0% 50.0%,12.3% 39.9%,6.7% 25.0%,22.4% 22.4%,25.0% 6.7%,39.9% 12.3%)">Say hi<br>↓</a>
   <div class="wrap">
     <div class="hero-text">
       <p class="kicker">Data science · Machine learning · Melbourne</p>
@@ -131,6 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
     </div>
   </div>
 </header>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Data science</span><i>✺</i><span>Machine learning</span><i>✺</i><span>Par avion</span><i>✺</i><span>Finance</span><i>✺</i><span>Crypto</span><i>✺</i><span>Return to sender</span><i>✺</i><span>Quantum computing</span><i>✺</i><span>Music</span><i>✺</i><span>Cinema</span><i>✺</i><span>Handle with care</span><i>✺</i><span>Melbourne</span><i>✺</i><span>Data science</span><i>✺</i><span>Machine learning</span><i>✺</i><span>Par avion</span><i>✺</i><span>Finance</span><i>✺</i><span>Crypto</span><i>✺</i><span>Return to sender</span><i>✺</i><span>Quantum computing</span><i>✺</i><span>Music</span><i>✺</i><span>Cinema</span><i>✺</i><span>Handle with care</span><i>✺</i><span>Melbourne</span><i>✺</i></div></div>
 
 <main>
 
@@ -196,7 +277,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
   <div class="mark m-quarter" aria-hidden="true"></div>
   <h2>Interests</h2>
   <div class="col">
-    <p>Finance, crypto and other cross-disciplinary niches are where I find the problems I build projects around. Movies and music are how I relax.</p>
+    <p>Day shift: finance, crypto and whichever odd cross-disciplinary corner needs a model. Night shift: movies and music, which is how I switch off.</p>
     <p>Quantum computing is the area I’m most curious about beyond machine learning, and I’m exploring it as a possible specialisation.</p>
     <p>I’m early, so I’m starting from the fundamentals and asking why a method works before how to run it, the same way I approach machine learning.</p>
   </div>
@@ -211,11 +292,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
     <a class="mail" href="mailto:mohammedsufyaan.in@gmail.com">mohammedsufyaan.in@gmail.com</a>
     <p class="sub">Everything I build is on <a href="https://github.com/mohammedsufyaanin-afk">GitHub</a>, where you can open an issue on a repo or follow new projects as they go up.</p>
     <div class="btns"><a class="listen" href="mailto:mohammedsufyaan.in@gmail.com">Send an email</a><a class="ghost" href="https://github.com/mohammedsufyaanin-afk" target="_blank" rel="noopener noreferrer">View GitHub ↗</a></div>
+    <button class="env" id="env" type="button" aria-expanded="false" aria-controls="envnote" aria-label="Open the envelope"><span class="paper" id="envnote"><b>लिफ़ाफ़ा</b><em>lifafa · noun · envelope</em>Consider this whole page one.</span><span class="pocket"></span><span class="flap"></span></button>
+    <span class="env-cap">Psst. Open me.</span>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>Sufyaan · Melbourne, Australia</span><a href="#now">Back to top</a></div></footer>
+<footer><div class="wrap"><span>Sufyaan · Melbourne, Australia</span><span class="lf" title="लिफ़ाफ़ा (lifafa): an envelope">Sealed with a lifafa ✉</span><a href="#now">Back to top</a></div></footer>
 
 <script>
 (function(){
@@ -271,7 +354,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
     function sm(t){return t*t*(3-2*t)}
     function n1(x,y){var xi=Math.floor(x),yi=Math.floor(y),u=sm(x-xi),q=sm(y-yi);return (v(xi,yi)*(1-u)+v(xi+1,yi)*u)*(1-q)+(v(xi,yi+1)*(1-u)+v(xi+1,yi+1)*u)*q}
     function n(x,y){return n1(x,y)*.7+n1(x*2.1,y*2.1)*.3}
-    var pal=[css('--red'),css('--yellow'),css('--blue')];
+    var pal=[css('--pink'),css('--yellow'),css('--blue')];
     g.fillStyle=css('--bg');g.fillRect(0,0,w,h);
     g.lineWidth=1.1;g.globalAlpha=.42;
     for(var k=0;k<1500;k++){
@@ -287,6 +370,39 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
   var tm;window.addEventListener('resize',function(){clearTimeout(tm);tm=setTimeout(function(){if(cv.parentElement.clientWidth!==lastW)render()},200)});
   matchMedia('(prefers-color-scheme:dark)').addEventListener('change',render);
   render();
+})();
+</script>
+<script>
+(function(){
+  var root=document.documentElement;root.classList.add('js');
+  var els=document.querySelectorAll('.item,.gal figure,.facts div,.col p.hello,.mail');
+  els.forEach(function(e){e.classList.add('rv')});
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){
+  var t=document.title;
+  document.addEventListener('visibilitychange',function(){document.title=document.hidden?'✉ You’ve got mail':t});
+  var env=document.getElementById('env');
+  env.addEventListener('click',function(){var o=env.classList.toggle('open');env.setAttribute('aria-expanded',o)});
+  try{console.log('%c✉ lifafa (n.) an envelope%c\nYou found the console. Hello. Say hi: mohammedsufyaan.in@gmail.com','font:700 16px monospace;background:#FFB400;color:#1A1411;padding:6px 10px','font:12px monospace')}catch(e){}
+  var code=[38,38,40,40,37,39,37,39,66,65],pos=0;
+  document.addEventListener('keydown',function(e){
+    pos=(e.keyCode===code[pos])?pos+1:(e.keyCode===code[0]?1:0);
+    if(pos===code.length){pos=0;shower()}
+  });
+  function shower(){
+    if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+    for(var i=0;i<28;i++){
+      var m=document.createElement('span');m.className='fall';m.textContent='✉';m.setAttribute('aria-hidden','true');
+      m.style.left=(Math.random()*100)+'vw';m.style.animationDuration=(3+Math.random()*3)+'s';m.style.animationDelay=(Math.random()*1.5)+'s';
+      document.body.appendChild(m);
+      (function(x){setTimeout(function(){x.remove()},7000)})(m);
+    }
+  }
 })();
 </script>
 </body>
