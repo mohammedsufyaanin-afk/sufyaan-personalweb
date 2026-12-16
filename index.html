@@ -388,7 +388,6 @@ footer{border-style:solid;border-width:10px 0 0;border-image:repeating-linear-gr
   document.addEventListener('visibilitychange',function(){document.title=document.hidden?'✉ You’ve got mail':t});
   var env=document.getElementById('env');
   env.addEventListener('click',function(){var o=env.classList.toggle('open');env.setAttribute('aria-expanded',o)});
-  try{console.log('%c✉ lifafa (n.) an envelope%c\nYou found the console. Hello. Say hi: mohammedsufyaan.in@gmail.com','font:700 16px monospace;background:#FFB400;color:#1A1411;padding:6px 10px','font:12px monospace')}catch(e){}
   var code=[38,38,40,40,37,39,37,39,66,65],pos=0;
   document.addEventListener('keydown',function(e){
     pos=(e.keyCode===code[pos])?pos+1:(e.keyCode===code[0]?1:0);
